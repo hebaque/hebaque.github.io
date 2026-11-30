@@ -77,9 +77,22 @@
       "location": "Egypt · Demo",
       "department": "OPERATIONS",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-51",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "MEP Engineer",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "The MEP Engineer is responsible for safe, technically compliant design and engineering delivery within Engineering & Technical Services. The role delivers reliable outcomes through disciplined coordination, accurate records and adherence to agreed technical, service or operating standards.\n\nCore responsibilities:\n1. Prepare or review technical drawings, specifications, calculations and discipline deliverables.\r\n2. Coordinate design inputs and resolve technical comments with project delivery and quality teams.\r\n3. Coordinate technical or operational interfaces, document decisions and close assigned issues on schedule.\r\n4. Maintain reliable records and verify outputs against approved requirements before handover.",
+      "location": "Egypt · Demo",
+      "department": "ENG",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
   "source": "ICON Recruitment explicitly authorized demo vacancies",
-  "updated": "2026-11-17"
+  "updated": "2026-11-30"
 }
