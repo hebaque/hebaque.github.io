@@ -90,9 +90,22 @@
       "location": "Egypt · Demo",
       "department": "ENG",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-52",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "QC Inspector",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "Verify materials, installations and workmanship against approved drawings, specifications and inspection plans. Record results so acceptance and reinspection decisions are traceable.\n\nCore responsibilities:\n• Check material identification and certificates before use. Perform or witness inspections and tests at required points.\n• Record measurements, results and locations. Identify nonconforming work and verify reinspection after agreed corrective measures.\n• Maintain inspection records and check the status of measuring equipment. Coordinate requested inspections with site and client teams.",
+      "location": "Egypt · Demo",
+      "department": "QA",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
   "source": "ICON Recruitment explicitly authorized demo vacancies",
-  "updated": "2026-11-30"
+  "updated": "2026-12-02"
 }
