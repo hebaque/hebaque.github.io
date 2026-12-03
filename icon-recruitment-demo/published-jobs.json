@@ -129,6 +129,19 @@
       "location": "Egypt · Demo",
       "department": "ADMIN",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-55",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "Safety Officer",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "Monitor site safety controls and help supervisors identify and resolve hazards during day-to-day construction. Maintain clear records of findings, incidents and corrective actions.\n\nCore responsibilities:\n• Carry out site inspections and verify that briefings, permits and work controls are in place for planned activities.\n• Report hazards and near misses, follow up corrective actions and escalate serious or repeated issues under the site procedure.\n• Support inductions, toolbox talks, emergency drills and incident fact gathering. Keep inspection and training records current.",
+      "location": "Egypt · Demo",
+      "department": "HSE",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
