@@ -103,6 +103,19 @@
       "location": "Egypt · Demo",
       "department": "QA",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-53",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "Chief Operating Officer",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "Lead company-wide operations for an engineering and construction business. Translate strategy into delivery priorities across offices and projects and hold operational leaders accountable for safe execution, margin and timely handover.\n\nCore responsibilities:\n• Set operating plans, capacity priorities and performance targets with functional and project leaders.\n• Review the portfolio for schedule exposure, cost overruns, cash risk and resource conflicts. Assign recovery actions and monitor closure.\n• Sponsor contractor performance, controls and lessons learned. Report significant delivery and HSE risks to executive leadership.",
+      "location": "Egypt · Demo",
+      "department": "EXEC",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
