@@ -142,6 +142,19 @@
       "location": "Egypt · Demo",
       "department": "HSE",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-56",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "QA Engineer",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "Support preventive quality assurance for construction packages. Make sure inspections and records are planned, controlled and traceable before work is released.\n\nCore responsibilities:\n• Review quality plans, inspection and test plans, procedures and submittals against project specifications.\n• Coordinate hold and witness points with construction, suppliers and inspectors. Check that test reports and records can be traced to the relevant work.\n• Analyze nonconformances and recurring defects, verify corrective actions and assemble complete quality evidence for handover.",
+      "location": "Egypt · Demo",
+      "department": "QA",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
