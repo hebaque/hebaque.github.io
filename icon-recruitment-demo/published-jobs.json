@@ -116,6 +116,19 @@
       "location": "Egypt · Demo",
       "department": "EXEC",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-54",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "Office Administrator",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "Keep the office organized and provide administrative support to department and project staff. Maintain orderly records, timely schedules and effective coordination of shared office services.\n\nCore responsibilities:\n• Coordinate meetings, calendars, correspondence and routine travel or visitor arrangements.\n• Maintain filing and archive records, distribute approved documents and track administrative requests to completion.\n• Monitor office supplies and service requests. Compile routine status information and handle confidential records appropriately.",
+      "location": "Egypt · Demo",
+      "department": "ADMIN",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
