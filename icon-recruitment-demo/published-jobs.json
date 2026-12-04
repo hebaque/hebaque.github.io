@@ -194,6 +194,19 @@
       "location": "Egypt · Demo",
       "department": "ENG",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-61",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "CAD Technician",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "The CAD Technician is responsible for accurate multidisciplinary engineering models and design records within Engineering & Technical Services. The role delivers reliable outcomes through disciplined coordination, accurate records and adherence to agreed technical, service or operating standards.\n\nCore responsibilities:\n1. Produce and validate coordinated digital models or technical drawings using approved standards.\r\n2. Resolve model clashes, document revisions and interface issues with discipline engineers.\r\n3. Prepare or review technical drawings, specifications, calculations and discipline deliverables.\r\n4. Coordinate design inputs and resolve technical comments with project delivery and quality teams.\r\n5. Follow relevant safety instructions, protect tools and equipment, and report defects or unsafe conditions.\r\n6. Complete shift, work-order or job records accurately and communicate completed work to the supervisor.",
+      "location": "Egypt · Demo",
+      "department": "ENG",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
