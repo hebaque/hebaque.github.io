@@ -194,9 +194,22 @@
       "location": "Egypt · Demo",
       "department": "ENG",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-62",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "Storekeeper",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "Control the receipt, storage and issue of materials and tools for project work. Give site teams dependable stock records and keep materials identifiable and suitable for use.\n\nCore responsibilities:\n• Check incoming deliveries against authorized documents, label and locate items, and record damaged or incorrect receipts.\n• Issue stock against approved requests and keep inventory movements, returns and transfers up to date.\n• Conduct cycle counts, investigate discrepancies and flag reorder, preservation or damaged-stock concerns to the warehouse supervisor.",
+      "location": "Egypt · Demo",
+      "department": "PROCUREMENT",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
   "source": "ICON Recruitment explicitly authorized demo vacancies",
-  "updated": "2026-12-04"
+  "updated": "2026-12-07"
 }
