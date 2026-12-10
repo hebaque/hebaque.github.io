@@ -207,9 +207,22 @@
       "location": "Egypt · Demo",
       "department": "PROCUREMENT",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-63",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "Compensation & Benefits Specialist",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "The Compensation & Benefits Specialist is responsible for equitable and accurate compensation administration within People & Culture. The role delivers reliable outcomes through disciplined coordination, accurate records and adherence to agreed technical, service or operating standards.\n\nCore responsibilities:\n1. Maintain salary structures, benefits records and policy calculations accurately.\r\n2. Prepare approved compensation analysis and coordinate payroll or benefits exceptions.\r\n3. Maintain accurate employee and recruitment records, and coordinate HR service delivery.\r\n4. Apply approved people policies, respond to manager queries and maintain HR process controls.\r\n5. Coordinate technical or operational interfaces, document decisions and close assigned issues on schedule.\r\n6. Maintain reliable records and verify outputs against approved requirements before handover.",
+      "location": "Egypt · Demo",
+      "department": "HR",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
   "source": "ICON Recruitment explicitly authorized demo vacancies",
-  "updated": "2026-12-07"
+  "updated": "2026-12-10"
 }
