@@ -220,9 +220,22 @@
       "location": "Egypt · Demo",
       "department": "HR",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-64",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "Document Controller",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "Maintaining all civil engineering project documentation, ensuring accuracy, proper version control, and timely distribution in line with project and company standards.\n\nCore responsibilities:\n1. Receive, register, and track all engineering project documents (Mechanical, Civil, Electrical & Utility) — including drawings, technical specifications, correspondence, and reports — and upload them to the document management system.\r\n2. Ensure proper document control processes are followed for numbering, labeling, version control, and filing.\r\n3. Prepare, print, and organize engineering drawings and ensure the correct revisions are distributed for site and office use.\r\n4. Distribute and transmit documents to relevant internal teams, consultants, and contractors in a timely manner.\r\n5. Support project teams in retrieving requested documents promptly to avoid delays in design or site activities.\r\n6. Coordinate with the finance team, under the supervision of the direct manager, to review, process, and verify subcontractor invoices in line with contract terms and project progress.\r\n7. Prepare and maintain timesheets for team members based on their assigned projects to ensure accurate tracking of project hours and resource allocation.\r\n8. Carry out any additional related responsibilities, within the scope of the role, to support continuous learning and professional development.",
+      "location": "Egypt · Demo",
+      "department": "OPERATIONS",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
   "source": "ICON Recruitment explicitly authorized demo vacancies",
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
