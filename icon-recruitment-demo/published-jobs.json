@@ -233,6 +233,19 @@
       "location": "Egypt · Demo",
       "department": "OPERATIONS",
       "projectRef": "DEMO-ICON"
+    },
+    {
+      "id": "DEMO-VAC-44",
+      "tags": [],
+      "type": "Full Time",
+      "slots": 1,
+      "title": "Construction Manager",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "The Construction Manager serves as the primary leader on-site and the main bridge between clients, architects, engineers, subcontractors, and construction crews. You will manage daily operations, track financial performance, enforce strict safety protocols, and resolve real-time hurdles to deliver successful builds.",
+      "location": "Egypt · Demo",
+      "department": "OPERATIONS",
+      "projectRef": "DEMO-ICON"
     }
   ],
   "mode": "demonstration",
