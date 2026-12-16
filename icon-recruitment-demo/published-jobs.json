@@ -170,6 +170,19 @@
       "projectRef": "DEMO-ICON"
     },
     {
+      "id": "DEMO-VAC-60",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "Project Scheduler",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "Build and maintain the project schedule so the team can see what drives key milestones, identify delays early and validate recovery options.",
+      "location": "Egypt · Demo",
+      "department": "PMO",
+      "projectRef": "DEMO-ICON"
+    },
+    {
       "id": "DEMO-VAC-61",
       "tags": [],
       "type": "Full-time",
@@ -222,6 +235,19 @@
       "projectRef": "DEMO-ICON"
     },
     {
+      "id": "DEMO-VAC-65",
+      "tags": [],
+      "type": "Full-time",
+      "slots": 1,
+      "title": "HR Recruiter",
+      "listed": true,
+      "project": "ICON Demonstration",
+      "summary": "Recruit for approved engineering, operations and support openings. Keep hiring managers informed and provide candidates with timely communication from initial contact through the handoff to onboarding.\n\nCore responsibilities:\n• Agree the essential requirements and sourcing plan with the hiring manager. Draft postings that reflect the approved role and criteria.\n• Source and screen applicants against documented requirements. Arrange interviews and record feedback and status in the recruitment system.\n• Coordinate reference checks and offer or onboarding handoffs through the approved process. Maintain accurate records and protect applicant information.",
+      "location": "Egypt · Demo",
+      "department": "HR",
+      "projectRef": "DEMO-ICON"
+    },
+    {
       "id": "DEMO-VAC-44",
       "tags": [],
       "type": "Full Time",
@@ -237,5 +263,5 @@
   ],
   "mode": "demonstration",
   "source": "ICON Recruitment explicitly authorized demo vacancies",
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }
