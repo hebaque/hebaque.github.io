@@ -2,5 +2,15 @@
   "schema_version": 1,
   "mode": "icon-public-careers",
   "cutoff_vacancy_id": 64,
-  "jobs": []
+  "jobs": [
+    {
+      "id": 65,
+      "title": "HR Recruiter",
+      "department": "HR",
+      "location": "Office - Administration Only",
+      "type": "Full-time",
+      "summary": "Recruit for approved engineering, operations and support openings. Keep hiring managers informed and provide candidates with timely communication from initial contact through the handoff to onboarding.\n\nCore responsibilities:\n• Agree the essential requirements and sourcing plan with the hiring manager. Draft postings that reflect the approved role and criteria.\n• Source and screen applicants against documented requirements. Arrange interviews and record feedback and status in the recruitment system.\n• Coordinate reference checks and offer or onboarding handoffs through the approved process. Maintain accurate records and protect applicant information.",
+      "closing_date": null
+    }
+  ]
 }
